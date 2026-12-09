@@ -1,20 +1,20 @@
 {
-  "name": "pytest_unused_fixtures",
-  "package": "pytest-unused-fixtures",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_unused_fixtures — مكتبة pytest_unused_fixtures للغة APL للغة APL",
-  "description": "مكتبة pytest_unused_fixtures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_unused_fixtures.",
-  "entry": "pytest_unused_fixtures_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-unused-fixtures"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_unused_fixtures"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_unused_fixtures"
+ "name": "pytest_unused_fixtures",
+ "package": "pytest-unused-fixtures",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_unused_fixtures للغة APL",
+ "description": "مكتبة pytest_unused_fixtures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_unused_fixtures.",
+ "entry": "pytest_unused_fixtures_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-unused-fixtures"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_unused_fixtures"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_unused_fixtures"
 }
